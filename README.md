@@ -1,83 +1,72 @@
 Hotel Management System
 
-1. Project Description
+Project Description
 
-The Hotel Management System is a simple C++ application designed to manage hotel rooms and customer reservations. It allows users to display rooms, book rooms, view reservations, search for reservations, and cancel bookings.
+Hotel Management System is a simple C++ console-based program used to manage hotel rooms and guest reservations.
 
-2. Project Objectives
+The system allows the user to add rooms, book rooms, check in guests, check out guests, and manage room status.
 
-- Manage hotel rooms and reservations.
-- Apply Object-Oriented Programming (OOP) concepts.
-- Practice using classes, objects, constructors, and functions.
-- Understand inheritance and polymorphism in C++.
+Classes Used
 
-3. Main Features
+1. Room: Stores room number, room type, price, and status.
+2. SingleRoom: Inherits from the Room class and represents a single room.
+3. DoubleRoom: Inherits from the Room class and represents a double room.
+4. Guest: Stores guest information, including the guest name.
+5. Reservation: Stores reservation details, dates, number of nights, and reservation status.
+6. Hotel: Manages rooms and reservations.
+
+OOP Concepts Used
+
+- Classes and Objects: Used to organize the program.
+- Encapsulation: Data members are private and accessed through public functions.
+- Constructors: Used to initialize objects.
+- Destructors: Used when objects are destroyed.
+- Inheritance: SingleRoom and DoubleRoom inherit from the Room class.
+
+Main Features
 
 1. Display All Rooms.
-2. Book a Room.
-3. Display All Reservations.
-4. Search Reservation by ID or Customer Name.
-5. Cancel Reservation.
-6. Exit the Program.
+2. Add New Room.
+3. Book a Room.
+4. Check In.
+5. Check Out.
+6. Display All Reservations.
+7. Search for a Room.
+8. Cancel Reservation.
+9. Room Maintenance.
+10. Exit.
 
-4. Object-Oriented Programming Concepts
+Room Types and Prices
 
-4.1 Classes and Objects
+Room Type| Price per Night
+Single Room| 50,000 IQD
+Double Room| 80,000 IQD
 
-The project uses classes such as "Room", "SingleRoom", "DoubleRoom", "Reservation", and "Hotel".
+How to Use
 
-Objects are created from these classes to represent hotel rooms, reservations, and the hotel system.
+1. Run the program.
+2. Choose an option from the main menu.
+3. Enter the required information.
+4. The system displays the result.
+5. Choose Exit to close the program.
 
-4.2 Encapsulation
+Booking Information
 
-Encapsulation is implemented by declaring data members as private or protected and providing public member functions to access or modify the data.
+When booking a room, the user enters:
 
-4.3 Constructors
+- Guest name.
+- Room number.
+- Check-in date.
+- Check-out date.
+- Number of nights.
 
-The project uses default constructors and parameterized constructors to initialize objects with default or specific values.
+The system automatically generates a reservation ID and calculates the total price.
 
-4.4 Destructors
-
-Destructors are used to handle object destruction. A virtual destructor is defined in the base class "Room".
-
-4.5 Inheritance
-
-The classes "SingleRoom" and "DoubleRoom" inherit from the base class "Room".
-
-This avoids code repetition and allows different room types to share common properties and functions.
-
-4.6 Access Modifiers
-
-The project uses:
-
-- "private" to protect data members.
-- "protected" to allow derived classes to access selected members.
-- "public" to provide access to functions and constructors.
-
-4.7 Polymorphism
-
-Polymorphism is implemented using virtual functions.
-
-The "calculatePrice()" and "displayInfo()" functions are overridden in the derived classes to provide different implementations.
-
-4.8 Function Overloading
-
-The "searchReservation()" function is overloaded to search for reservations using either a reservation ID or a customer name.
-
-5. Classes Used
-
-- Room: The base class that stores common room information.
-- SingleRoom: Represents a single room.
-- DoubleRoom: Represents a double room.
-- Reservation: Stores customer reservation information.
-- Hotel: Manages rooms and reservations.
-
-6. Program Requirements
+Technologies Used
 
 - Programming Language: C++
-- Standard: C++17
-- Programming Paradigm: Object-Oriented Programming
+- IDE: Code::Blocks
 
-7. Conclusion
+Note
 
-This project demonstrates the main concepts of Object-Oriented Programming in C++. It provides a simple way to manage hotel rooms and reservations while applying encapsulation, inheritance, polymorphism, constructors, destructors, and function overloading.
+Reservations are stored during program execution only. They are not saved after closing the program.
